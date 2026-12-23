@@ -71,3 +71,20 @@ The disk rule (`selfheal-disk-rule`) uses the same pattern with `selfheal-disk-h
 ## Possible improvements
 
 - Defining the setup as code
+
+  ## Screenshots
+
+### Automatic restart
+![Recovery log](screenshots/recovery.png)
+
+### Restart blocked by bad config
+![Config test failed](screenshots/config-failed.png)
+
+### Disk recovery
+![Disk cleanup](screenshots/disk-cleanup.png)
+
+### Alarm
+![CloudWatch alarm](screenshots/alarm.png)
+
+### No inbound rules
+![Security group](screenshots/no-inbound-rules.png)
