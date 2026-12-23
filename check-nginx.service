@@ -1,0 +1,6 @@
+[Unit]
+Description=Report Nginx health to CloudWatch
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/check-nginx.sh
