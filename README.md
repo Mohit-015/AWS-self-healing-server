@@ -68,11 +68,7 @@ The disk rule (`selfheal-disk-rule`) uses the same pattern with `selfheal-disk-h
 - **21:12:46:** automatic cleanup ran.
 - **Result:** disk back to 20% with no manual action.
 
-## Possible improvements
-
-- Defining the setup as code
-
-  ## Screenshots
+## Screenshots
 
 ### Automatic restart
 ![Recovery log](screenshots/recovery.png)
@@ -88,3 +84,8 @@ The disk rule (`selfheal-disk-rule`) uses the same pattern with `selfheal-disk-h
 
 ### No inbound rules
 ![Security group](screenshots/no-inbound-rules.png)
+
+## Possible improvements
+
+- Defining the setup as code
+
